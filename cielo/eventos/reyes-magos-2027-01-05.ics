@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Tres Reyes Magos
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:reyes-magos-2027-01-05@elprimetimerd.github.io
+DTSTAMP:20261231T162802Z
+LAST-MODIFIED:20261231T162802Z
+SEQUENCE:0
+DTSTART:20270106T010000Z
+DTEND:20270106T020000Z
+SUMMARY:Los Tres Reyes Magos: mira al este
+DESCRIPTION:Mira entre el este y el sureste\, a la mitad del cielo. Son tre
+ s estrellas seguidas y casi iguales: el cinturón de Orión. Apuntan a Sir
+ io\, la estrella más brillante de la noche.\n\nPríamo Méndez en YouTube
+ : https://www.youtube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Tres Reyes Magos: mira al este
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Tres Reyes Magos: mira al este
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
