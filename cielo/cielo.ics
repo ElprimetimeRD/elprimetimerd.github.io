@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:El cielo de RD
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:estacion-2027-01-03@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270103T102100Z
+DTEND:20270103T102800Z
+SUMMARY:Estación Espacial: mira al noreste
+DESCRIPTION:Mira hacia el noreste. A las 6:24 llega a la mitad del cielo y 
+ luego baja por el sureste. Es una luz blanca que cruza sin parpadear. Se v
+ e a simple vista en todo el país. La hora puede cambiar un minuto: confí
+ rmala el día antes en la app Spot the Station\, de la NASA.\n\nPríamo M
+ éndez en YouTube: https://www.youtube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al noreste
+TRIGGER:-PT10H21M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al noreste
+TRIGGER:-PT20M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cuadrantidas-2027-01-04@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270104T080000Z
+DTEND:20270104T094500Z
+SUMMARY:Cuadrántidas: meteoros hacia el noreste
+DESCRIPTION:Acuéstate mirando hacia el noreste\, en un lugar oscuro y sin 
+ ver la pantalla. Tus ojos tardan unos 30 minutos en adaptarse. En el pico 
+ son unos 80 por hora\; en RD se ven menos\, porque aquí salen después de
+ l pico. La Luna casi no molesta.\n\nPríamo Méndez en YouTube: https://ww
+ w.youtube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cuadrántidas: meteoros hacia el noreste
+TRIGGER:-PT8H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cuadrántidas: meteoros hacia el noreste
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:estacion-2027-01-05@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270105T234100Z
+DTEND:20270105T234500Z
+SUMMARY:Estación Espacial: mira al suroeste
+DESCRIPTION:Sube por el suroeste hasta casi lo más alto del cielo y se apa
+ ga al entrar en la sombra de la Tierra. Es el pase más brillante de la se
+ mana. Se ve a simple vista en todo el país. La hora puede cambiar un minu
+ to: confírmala el día antes en la app Spot the Station\, de la NASA.\n\n
+ Príamo Méndez en YouTube: https://www.youtube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al suroeste
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al suroeste
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:estacion-2027-01-06@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270106T225300Z
+DTEND:20270106T225900Z
+SUMMARY:Estación Espacial: mira al sur
+DESCRIPTION:Sale por el sur\, pasa por el sureste a poco más de un tercio 
+ del cielo y se apaga hacia el este. Por si el martes hubo nubes. La hora p
+ uede cambiar un minuto: confírmala el día antes en la app Spot the Stati
+ on\, de la NASA.\n\nPríamo Méndez en YouTube: https://www.youtube.com/@E
+ lPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al sur
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al sur
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:estacion-2027-01-08@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270108T225200Z
+DTEND:20270108T225900Z
+SUMMARY:Estación Espacial: mira al oeste
+DESCRIPTION:La Estación Espacial sale por el oeste y cruza por el noroeste
+ \, casi a la mitad del cielo. Se ve a simple vista en todo el país. La ho
+ ra puede cambiar un minuto: confírmala el día antes en la app Spot the S
+ tation\, de la NASA.\n\nPríamo Méndez en YouTube: https://www.youtube.co
+ m/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al oeste
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al oeste
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:superluna-2027-01-22@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270122T225000Z
+DTEND:20270122T235000Z
+SUMMARY:Superluna: sale por el este-noreste
+DESCRIPTION:Busca un horizonte despejado hacia el este-noreste. Es la luna 
+ llena más cercana de 2027. Al salir parece gigante\, pero es una ilusión
+ : en lo alto mide lo mismo.\n\nPríamo Méndez en YouTube: https://www.you
+ tube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Superluna: sale por el este-noreste
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Superluna: sale por el este-noreste
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luna-jupiter-2027-01-23@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:La Luna junto a Júpiter: mira al este
+DESCRIPTION:Mira hacia el este. Júpiter es el punto brillante que tiene la
+  Luna al lado\, a un pulgar de distancia con el brazo estirado. Caben junt
+ os en una foto de celular.\n\nPríamo Méndez en YouTube: https://www.yout
+ ube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Luna junto a Júpiter: mira al este
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Luna junto a Júpiter: mira al este
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-02-20@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270220T223700Z
+DTEND:20270221T011300Z
+SUMMARY:Eclipse penumbral de Luna: mira al este
+DESCRIPTION:La Luna sale por el este ya en eclipse. Mírala cerca de las 7:
+ 13 p. m.\, que es el máximo. Es un eclipse suave: apenas una sombra en un
+  borde\, y no se pone roja.\n\nPríamo Méndez en YouTube: https://www.you
+ tube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eclipse penumbral de Luna: mira al este
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eclipse penumbral de Luna: mira al este
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

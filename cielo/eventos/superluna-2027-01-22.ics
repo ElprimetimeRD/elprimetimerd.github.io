@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sale la superluna de enero
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:superluna-2027-01-22@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270122T225000Z
+DTEND:20270122T235000Z
+SUMMARY:Superluna: sale por el este-noreste
+DESCRIPTION:Busca un horizonte despejado hacia el este-noreste. Es la luna 
+ llena más cercana de 2027. Al salir parece gigante\, pero es una ilusión
+ : en lo alto mide lo mismo.\n\nPríamo Méndez en YouTube: https://www.you
+ tube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Superluna: sale por el este-noreste
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Superluna: sale por el este-noreste
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

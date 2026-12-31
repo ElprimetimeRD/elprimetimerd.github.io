@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Otra oportunidad para la Estación
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:estacion-2027-01-06@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270106T225300Z
+DTEND:20270106T225900Z
+SUMMARY:Estación Espacial: mira al sur
+DESCRIPTION:Sale por el sur\, pasa por el sureste a poco más de un tercio 
+ del cielo y se apaga hacia el este. Por si el martes hubo nubes. La hora p
+ uede cambiar un minuto: confírmala el día antes en la app Spot the Stati
+ on\, de la NASA.\n\nPríamo Méndez en YouTube: https://www.youtube.com/@E
+ lPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al sur
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Estación Espacial: mira al sur
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

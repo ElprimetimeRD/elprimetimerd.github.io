@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eclipse penumbral de Luna
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eclipse-2027-02-20@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270220T223700Z
+DTEND:20270221T011300Z
+SUMMARY:Eclipse penumbral de Luna: mira al este
+DESCRIPTION:La Luna sale por el este ya en eclipse. Mírala cerca de las 7:
+ 13 p. m.\, que es el máximo. Es un eclipse suave: apenas una sombra en un
+  borde\, y no se pone roja.\n\nPríamo Méndez en YouTube: https://www.you
+ tube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eclipse penumbral de Luna: mira al este
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eclipse penumbral de Luna: mira al este
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

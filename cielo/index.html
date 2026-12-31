@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>El cielo de RD en tu calendario</title>
+<meta name="claude:search" content="Calendario del cielo de República Dominicana: lista de eventos que se ven sin telescopio (Estación Espacial, lluvias de meteoros, superluna, eclipse), cada uno con un botón para agregarlo al calendario de iPhone o Android y recibir la alerta. Página nocturna con una foto de la Estación junto a la Luna.">
+<meta name="description" content="Agrega a tu celular los próximos eventos del cielo de República Dominicana y recibe la alerta. Gratis, por Príamo Méndez.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14151f">
+<meta property="og:title" content="El cielo de RD en tu calendario"><meta property="og:description" content="Elige un evento y tu celular te avisa."><meta property="og:image" content="https://elprimetimerd.github.io/cielo/cielo.jpg"><meta property="og:url" content="https://elprimetimerd.github.io/cielo/">
+<style>
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(serif.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(sans.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(sans6.woff2) format("woff2")}
+:root{color-scheme:dark;--noche:#14151f;--luna:#f7f4ec;--suave:#cfccd8;--azul:#b9c4ff;--linea:rgba(247,244,236,.18)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(#14151f 0,#14151f 60vh,#4a424e 100%) no-repeat #4a424e;color:var(--luna);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.dia b{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;line-height:1.04;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:0;border-radius:26px;background:var(--luna);color:#14151f;font:600 17px/1.2 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.b:hover{background:#fff}.b.dos{background:none;color:var(--luna);box-shadow:inset 0 0 0 1.5px var(--luna)}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:relative;min-height:min(74vh,640px);display:flex;align-items:flex-end;isolation:isolate}
+header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 0;z-index:-1;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+header div,main,.pie{width:min(100% - 40px,760px);margin-inline:auto}
+header div{padding-bottom:22px}
+h1{font-size:clamp(44px,12vw,76px)}
+header p{margin-top:14px;font-size:19px;max-width:32em}
+</style>
+<header><img src="cielo.jpg" alt="Foto nocturna de Santo Domingo: la Estación Espacial cruza el cielo en una línea de trazos junto a la Luna, sobre las torres iluminadas." width="1800" height="1200">
+<div><h1>El cielo de RD, en tu calendario</h1><p>Elige un evento y tu celular te avisa antes de que empiece. Es gratis y no tienes que registrarte.</p></div></header>
+<main>
+<style>
+.tel{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:20px 0 26px;border-bottom:1px solid var(--linea)}
+.tel div{display:inline-flex;border-radius:24px;box-shadow:inset 0 0 0 1.5px var(--linea);padding:4px}
+.tel button{min-height:44px;padding:0 20px;border:0;border-radius:22px;background:none;color:var(--luna);font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.tel button[aria-pressed=true]{background:var(--luna);color:#14151f}
+article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 20px;padding:30px 0;border-bottom:1px solid var(--linea)}
+.dia{line-height:1}.dia b{display:block;font-size:72px;line-height:.86;color:var(--azul)}.dia span{display:block;margin-top:12px;color:var(--suave);font-size:15px}
+h2{font-size:33px}.hora{margin:8px 0 10px;font-weight:600}.mas{margin-top:6px;color:var(--suave)}
+.bot{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+[data-t=ios] .and,[data-t=and] .ios{display:none}
+#fin{padding:34px 0}
+@media(max-width:430px){article{grid-template-columns:62px minmax(0,1fr);gap:0 14px}.dia b{font-size:56px}.dia span{font-size:14px;margin-top:9px}h2{font-size:30px}.b{padding:0 20px}}
+</style>
+<div class="tel" id="tel" hidden><span id="tq">Mi celular es</span><div role="group" aria-labelledby="tq"><button id="t-ios" type="button">iPhone</button><button id="t-and" type="button">Android</button></div></div>
+<article data-fin="2027-01-03T10:28:00Z">
+<p class="dia"><b>3</b><span>enero</span></p>
+<div><h2>Pasa la Estación Espacial</h2><p class="hora">Domingo, de 6:21 a 6:27&nbsp;a.&nbsp;m.</p><p>Mira hacia el noreste. A las 6:24 llega a la mitad del cielo y luego baja por el sureste.</p><p class="mas">Es una luz blanca que cruza sin parpadear. Se ve a simple vista en todo el país.</p>
+<p class="bot"><a class="b ios" data-id="estacion-2027-01-03" href="https://elprimetimerd.github.io/cielo/eventos/estacion-2027-01-03.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Estaci%C3%B3n%20Espacial%3A%20mira%20al%20noreste&amp;dates=20270103T102100Z%2F20270103T102800Z&amp;details=Mira%20hacia%20el%20noreste.%20A%20las%206%3A24%20llega%20a%20la%20mitad%20del%20cielo%20y%20luego%20baja%20por%20el%20sureste.%20Es%20una%20luz%20blanca%20que%20cruza%20sin%20parpadear.%20Se%20ve%20a%20simple%20vista%20en%20todo%20el%20pa%C3%ADs.%20La%20hora%20puede%20cambiar%20un%20minuto%3A%20conf%C3%ADrmala%20el%20d%C3%ADa%20antes%20en%20la%20app%20Spot%20the%20Station%2C%20de%20la%20NASA.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-04T09:45:00Z">
+<p class="dia"><b>4</b><span>enero</span></p>
+<div><h2>Lluvia de meteoros Cuadrántidas</h2><p class="hora">Lunes, de 4:00 a 5:45&nbsp;a.&nbsp;m.</p><p>Acuéstate mirando hacia el noreste, en un lugar oscuro y sin ver la pantalla. Tus ojos tardan unos 30 minutos en adaptarse.</p><p class="mas">En el pico son unos 80 por hora; en RD se ven menos, porque aquí salen después del pico. La Luna casi no molesta.</p>
+<p class="bot"><a class="b ios" data-id="cuadrantidas-2027-01-04" href="https://elprimetimerd.github.io/cielo/eventos/cuadrantidas-2027-01-04.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cuadr%C3%A1ntidas%3A%20meteoros%20hacia%20el%20noreste&amp;dates=20270104T080000Z%2F20270104T094500Z&amp;details=Acu%C3%A9state%20mirando%20hacia%20el%20noreste%2C%20en%20un%20lugar%20oscuro%20y%20sin%20ver%20la%20pantalla.%20Tus%20ojos%20tardan%20unos%2030%20minutos%20en%20adaptarse.%20En%20el%20pico%20son%20unos%2080%20por%20hora%3B%20en%20RD%20se%20ven%20menos%2C%20porque%20aqu%C3%AD%20salen%20despu%C3%A9s%20del%20pico.%20La%20Luna%20casi%20no%20molesta.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-05T23:45:00Z">
+<p class="dia"><b>5</b><span>enero</span></p>
+<div><h2>La Estación Espacial pasa por encima</h2><p class="hora">Martes, de 7:41 a 7:44&nbsp;p.&nbsp;m.</p><p>Sube por el suroeste hasta casi lo más alto del cielo y se apaga al entrar en la sombra de la Tierra.</p><p class="mas">Es el pase más brillante de la semana. Se ve a simple vista en todo el país.</p>
+<p class="bot"><a class="b ios" data-id="estacion-2027-01-05" href="https://elprimetimerd.github.io/cielo/eventos/estacion-2027-01-05.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Estaci%C3%B3n%20Espacial%3A%20mira%20al%20suroeste&amp;dates=20270105T234100Z%2F20270105T234500Z&amp;details=Sube%20por%20el%20suroeste%20hasta%20casi%20lo%20m%C3%A1s%20alto%20del%20cielo%20y%20se%20apaga%20al%20entrar%20en%20la%20sombra%20de%20la%20Tierra.%20Es%20el%20pase%20m%C3%A1s%20brillante%20de%20la%20semana.%20Se%20ve%20a%20simple%20vista%20en%20todo%20el%20pa%C3%ADs.%20La%20hora%20puede%20cambiar%20un%20minuto%3A%20conf%C3%ADrmala%20el%20d%C3%ADa%20antes%20en%20la%20app%20Spot%20the%20Station%2C%20de%20la%20NASA.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-06T22:59:00Z">
+<p class="dia"><b>6</b><span>enero</span></p>
+<div><h2>Otra oportunidad para la Estación</h2><p class="hora">Miércoles, de 6:53 a 6:58&nbsp;p.&nbsp;m.</p><p>Sale por el sur, pasa por el sureste a poco más de un tercio del cielo y se apaga hacia el este.</p><p class="mas">Por si el martes hubo nubes.</p>
+<p class="bot"><a class="b ios" data-id="estacion-2027-01-06" href="https://elprimetimerd.github.io/cielo/eventos/estacion-2027-01-06.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Estaci%C3%B3n%20Espacial%3A%20mira%20al%20sur&amp;dates=20270106T225300Z%2F20270106T225900Z&amp;details=Sale%20por%20el%20sur%2C%20pasa%20por%20el%20sureste%20a%20poco%20m%C3%A1s%20de%20un%20tercio%20del%20cielo%20y%20se%20apaga%20hacia%20el%20este.%20Por%20si%20el%20martes%20hubo%20nubes.%20La%20hora%20puede%20cambiar%20un%20minuto%3A%20conf%C3%ADrmala%20el%20d%C3%ADa%20antes%20en%20la%20app%20Spot%20the%20Station%2C%20de%20la%20NASA.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-08T22:59:00Z">
+<p class="dia"><b>8</b><span>enero</span></p>
+<div><h2>Último buen pase de la semana</h2><p class="hora">Viernes, de 6:52 a 6:59&nbsp;p.&nbsp;m.</p><p>La Estación Espacial sale por el oeste y cruza por el noroeste, casi a la mitad del cielo.</p><p class="mas">Se ve a simple vista en todo el país.</p>
+<p class="bot"><a class="b ios" data-id="estacion-2027-01-08" href="https://elprimetimerd.github.io/cielo/eventos/estacion-2027-01-08.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Estaci%C3%B3n%20Espacial%3A%20mira%20al%20oeste&amp;dates=20270108T225200Z%2F20270108T225900Z&amp;details=La%20Estaci%C3%B3n%20Espacial%20sale%20por%20el%20oeste%20y%20cruza%20por%20el%20noroeste%2C%20casi%20a%20la%20mitad%20del%20cielo.%20Se%20ve%20a%20simple%20vista%20en%20todo%20el%20pa%C3%ADs.%20La%20hora%20puede%20cambiar%20un%20minuto%3A%20conf%C3%ADrmala%20el%20d%C3%ADa%20antes%20en%20la%20app%20Spot%20the%20Station%2C%20de%20la%20NASA.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-22T23:50:00Z">
+<p class="dia"><b>22</b><span>enero</span></p>
+<div><h2>Sale la superluna de enero</h2><p class="hora">Viernes, desde las 6:52&nbsp;p.&nbsp;m.</p><p>Busca un horizonte despejado hacia el este-noreste.</p><p class="mas">Es la luna llena más cercana de 2027. Al salir parece gigante, pero es una ilusión: en lo alto mide lo mismo.</p>
+<p class="bot"><a class="b ios" data-id="superluna-2027-01-22" href="https://elprimetimerd.github.io/cielo/eventos/superluna-2027-01-22.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Superluna%3A%20sale%20por%20el%20este-noreste&amp;dates=20270122T225000Z%2F20270122T235000Z&amp;details=Busca%20un%20horizonte%20despejado%20hacia%20el%20este-noreste.%20Es%20la%20luna%20llena%20m%C3%A1s%20cercana%20de%202027.%20Al%20salir%20parece%20gigante%2C%20pero%20es%20una%20ilusi%C3%B3n%3A%20en%20lo%20alto%20mide%20lo%20mismo.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-01-24T02:30:00Z">
+<p class="dia"><b>23</b><span>enero</span></p>
+<div><h2>La Luna junto a Júpiter</h2><p class="hora">Sábado, de 8:30 a 10:30&nbsp;p.&nbsp;m.</p><p>Mira hacia el este. Júpiter es el punto brillante que tiene la Luna al lado, a un pulgar de distancia con el brazo estirado.</p><p class="mas">Caben juntos en una foto de celular.</p>
+<p class="bot"><a class="b ios" data-id="luna-jupiter-2027-01-23" href="https://elprimetimerd.github.io/cielo/eventos/luna-jupiter-2027-01-23.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=La%20Luna%20junto%20a%20J%C3%BApiter%3A%20mira%20al%20este&amp;dates=20270124T003000Z%2F20270124T023000Z&amp;details=Mira%20hacia%20el%20este.%20J%C3%BApiter%20es%20el%20punto%20brillante%20que%20tiene%20la%20Luna%20al%20lado%2C%20a%20un%20pulgar%20de%20distancia%20con%20el%20brazo%20estirado.%20Caben%20juntos%20en%20una%20foto%20de%20celular.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<article data-fin="2027-02-21T01:13:00Z">
+<p class="dia"><b>20</b><span>febrero</span></p>
+<div><h2>Eclipse penumbral de Luna</h2><p class="hora">Sábado, de 6:37 a 9:13&nbsp;p.&nbsp;m.</p><p>La Luna sale por el este ya en eclipse. Mírala cerca de las 7:13&nbsp;p.&nbsp;m., que es el máximo.</p><p class="mas">Es un eclipse suave: apenas una sombra en un borde, y no se pone roja.</p>
+<p class="bot"><a class="b ios" data-id="eclipse-2027-02-20" href="https://elprimetimerd.github.io/cielo/eventos/eclipse-2027-02-20.ics">Agregar en iPhone</a><a class="b and" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Eclipse%20penumbral%20de%20Luna%3A%20mira%20al%20este&amp;dates=20270220T223700Z%2F20270221T011300Z&amp;details=La%20Luna%20sale%20por%20el%20este%20ya%20en%20eclipse.%20M%C3%ADrala%20cerca%20de%20las%207%3A13%20p.%20m.%2C%20que%20es%20el%20m%C3%A1ximo.%20Es%20un%20eclipse%20suave%3A%20apenas%20una%20sombra%20en%20un%20borde%2C%20y%20no%20se%20pone%20roja.%0A%0Ahttps%3A%2F%2Fwww.youtube.com%2F%40ElPrimeTimeRD&amp;location=Rep%C3%BAblica%20Dominicana&amp;trp=false&amp;crm=AVAILABLE" target="_blank" rel="noopener">Agregar en Android</a></p></div></article>
+<p id="fin" hidden>Estoy preparando los próximos eventos. Vuelve en unos días.</p>
+<style>
+.dosc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 40px;padding:44px 0 50px}
+.dosc p{margin-top:10px}.dosc .b{margin-top:18px}
+.pie{padding:26px 0 56px;border-top:1px solid var(--linea);color:var(--suave);font-size:15px}.pie p+p{margin-top:10px}
+</style>
+<div class="dosc"><section><h2>Cómo te avisa</h2>
+<p class="ios">En iPhone, el evento ya trae dos alertas: una con tiempo para prepararte y otra minutos antes. Si el botón no abre el calendario, abre esta página en Safari.</p>
+<p class="and">En Android, Google Calendar te avisa 30 minutos antes, o con el tiempo que tengas puesto. Puedes cambiarlo al guardar.</p>
+<p>Es una notificación, no un despertador: para los eventos de madrugada, pon también una alarma.</p></section>
+<section><h2>Recíbelos todos</h2>
+<p class="ios">Suscríbete y los eventos nuevos llegan solos a tu calendario. Al hacerlo, deja activadas las alertas.</p><p class="ios"><a class="b dos" href="webcal://elprimetimerd.github.io/cielo/cielo.ics">Suscribirme en iPhone</a></p><p class="and">Google solo permite suscribirse desde una computadora: en Google Calendar, abre «Otros calendarios», «Desde URL», y pega este enlace.</p><p class="and"><button class="b dos" id="copia" type="button" data-u="https://elprimetimerd.github.io/cielo/cielo.ics">Copiar el enlace</button></p></section></div>
+</main>
+<footer class="pie"><p>Hecho por Príamo Méndez, que sale a grabar el cielo de Santo Domingo sin telescopio. <a href="https://www.youtube.com/@ElPrimeTimeRD" target="_blank" rel="noopener">Míralo en YouTube</a>.</p>
+<p>Las horas son de República Dominicana. Las de la Estación Espacial salen de datos orbitales de la NASA y pueden cambiar un minuto: confírmalas el día antes en la app Spot the Station. Todo depende de que el cielo esté despejado.</p>
+<p>Foto: la Estación Espacial junto a la Luna, Santo Domingo, 21 de febrero de 2019. Príamo Méndez.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),b=document.body,ua=navigator.userAgent;
+const pon=(t,g)=>{b.dataset.t=t;for(const k of['ios','and'])$('t-'+k).setAttribute('aria-pressed',k===t);if(g)try{localStorage.setItem('telefono',t)}catch{}};
+let t;try{t=localStorage.getItem('telefono')}catch{}
+const apple=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1);
+pon(t==='ios'||t==='and'?t:apple?'ios':'and');$('tel').hidden=false;
+for(const k of['ios','and'])$('t-'+k).onclick=()=>pon(k,true);
+let n=0;for(const a of document.querySelectorAll('article')){a.hidden=new Date(a.dataset.fin)<new Date();a.style.display=a.hidden?'none':'';n+=!a.hidden}
+$('fin').hidden=n>0;
+// en Android abre la app de Google Calendar; si no está, la web
+if(/Android/.test(ua)&&!/; ?wv\)|Instagram|FBA[NV]|TikTok|musical_ly/.test(ua))for(const a of document.querySelectorAll('a.and')){const u=a.href;a.removeAttribute('target');a.href='intent://'+u.slice(8)+'#Intent;scheme=https;package=com.google.android.calendar;S.browser_fallback_url='+encodeURIComponent(u)+';end'}
+$('copia').onclick=async e=>{const c=e.currentTarget,u=c.dataset.u;try{await navigator.clipboard.writeText(u);c.textContent='Enlace copiado'}catch{c.textContent=u}};}</script></body></html>

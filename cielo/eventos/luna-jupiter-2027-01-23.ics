@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priamo Mendez//El cielo de RD//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Luna junto a Júpiter
+X-WR-CALDESC:Lo que se puede ver en el cielo de República Dominicana sin t
+ elescopio. Por Príamo Méndez\, @ElPrimeTimeRD.
+X-WR-TIMEZONE:America/Santo_Domingo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:luna-jupiter-2027-01-23@elprimetimerd.github.io
+DTSTAMP:20261231T151927Z
+LAST-MODIFIED:20261231T151927Z
+SEQUENCE:0
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:La Luna junto a Júpiter: mira al este
+DESCRIPTION:Mira hacia el este. Júpiter es el punto brillante que tiene la
+  Luna al lado\, a un pulgar de distancia con el brazo estirado. Caben junt
+ os en una foto de celular.\n\nPríamo Méndez en YouTube: https://www.yout
+ ube.com/@ElPrimeTimeRD
+LOCATION:República Dominicana
+URL:https://elprimetimerd.github.io/cielo/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Luna junto a Júpiter: mira al este
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La Luna junto a Júpiter: mira al este
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
